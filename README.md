@@ -1,112 +1,108 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=200&color=0A192F&text=We're%20all%20a%20part%20of%20something%20larger.&fontColor=FFFFFF&fontSize=30)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0A192F,100:112240&text=Jo%C3%A3o%20Pedro%20Rodrigues%20Silva&fontColor=F5F7FA&fontSize=34&desc=DATA%20ANALYTICS%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20AUTOMATION&descSize=14&descAlignY=72&descColor=64FFDA" width="100%" alt="João Pedro Rodrigues Silva — Data Analytics, Software Engineering and Automation" />
 
-<p align="center">
-  <img src="https://imgcdn.agendadigitale.eu/wp-content/uploads/2020/11/14161354/outer-wilds.jpg.webp" width="450px" style="border: 4px solid #0A192F; border-radius: 16px;" alt="Outer Wilds Theme" />
-</p>
+## Sobre mim
 
----
+Sou estudante do **9º período de Engenharia da Computação no CEFET-MG (Campus Divinópolis)** e **Analista de Dados na Master**, na área de Cobranças. Trabalho com análise de indicadores, avaliação de desempenho, organização de bases e produção de informações para apoiar decisões operacionais.
 
-## 🇧🇷 Português
+Tenho interesse em **engenharia de dados, automação de processos, desenvolvimento de software e análise computacional**. Na iniciação científica, concluída no CEFET-MG, desenvolvi uma ferramenta em Python para processamento e análise de dados de simulações de transitórios eletromagnéticos.
 
-# 👋 Seja bem-vindo, Viajante!  
-> “Estamos todos conectados, somos parte de algo maior.” – *Outer Wilds*
+## Projetos em destaque
 
-## 🧠 Me chamo João Pedro Rodrigues Silva
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/LIS-ANALYSIS">LIS-ANALYSIS</a></h3>
+      <p>Aplicação Python para automatizar simulações no ATP, parametrizar arquivos de entrada e analisar resultados de transitórios eletromagnéticos. Inclui interface gráfica, execução em lote, geração de planilhas e gráficos, testes e documentação.</p>
+      <sub>Python · Pandas · NumPy · SciPy · Matplotlib · CustomTkinter · OpenPyXL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/DF-AUTOMATIZADO">DF-AUTOMATIZADO</a></h3>
+      <p>Pipeline para automatização de etapas de desenho computacional de fármacos: preparação de estruturas, docking molecular, cálculo de RMSD e organização dos resultados.</p>
+      <sub>MAXScript · Python · AutoDock Vina · Dock6 · Open Babel · NumPy</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/LAC">LAC — Lazy Associative Classification</a></h3>
+      <p>Implementação de um algoritmo de classificação associativa, com foco em estruturas de dados, otimização e eficiência computacional.</p>
+      <sub>C++ · Estruturas de dados · Algoritmos de classificação</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/MINMAX">MINMAX</a></h3>
+      <p>Comparação experimental de algoritmos para busca de valores mínimos e máximos, considerando diferentes tamanhos e ordenações de vetores e medindo tempos de execução.</p>
+      <sub>C++ · Análise de algoritmos · Gnuplot</sub>
+    </td>
+  </tr>
+</table>
 
-Sou estudante de Engenharia da Computação no CEFET-MG (Campus Divinópolis), atualmente no 7º período.  
-Tenho buscado desenvolver minhas habilidades em programação e explorar áreas como desenvolvimento de jogos, interfaces gráficas e lógica de programação.
+**Outros projetos:** [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) — jogo educacional para Sinais e Sistemas Lineares · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) — jogo desenvolvido em Lua para TIC-80 · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) — implementação de autômatos.
 
-🎯 Busco projetos que unam tecnologia e criatividade, com soluções que envolvam tanto hardware quanto software.
-
----
-
-### 🎓 Formação e Atividades Acadêmicas
-- 📚 Engenharia da Computação – CEFET-MG (7º Período)
-- 🔬 Voluntário de Iniciação Científica
-- 👨‍🏫 Monitor de Algoritmos e Estruturas de Dados II (AEDS II)
-- 🏆 2º Lugar na META 2025 – CEFET-MG Divinópolis
-- 📄 Apresentação de trabalho no WRE 2025
-- 💻 Integrante do projeto de extensão CEFET++
-- 🎯 Organização da Semana das Engenharias do CEFET-MG
-
----
-
-### 🧪 Tecnologias & Linguagens em Estudo
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-### 📊 Estatísticas GitHub
+## Tecnologias e ferramentas
 
 <div align="center">
-  <a href="https://github.com/Jottynha">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Jottynha&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jottynha&layout=compact&langs_count=7&theme=radical"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
 </div>
 
----
+| Área               | Tecnologias                                                                        |
+| ------------------- | ---------------------------------------------------------------------------------- |
+| Dados e automação | Python, SQL, Pandas, NumPy, SciPy, Matplotlib, OpenPyXL, PostgreSQL                |
+| Desenvolvimento     | C, C++, Java, JavaScript, Lua, Pascal, MAXScript, HTML e CSS                       |
+| Ferramentas         | Git, GitHub, Linux, VS Code, LaTeX, ATP/ATPDraw, AutoDock Vina, Dock6 e Open Babel |
 
-### 📫 Contato
+## Formação e atividades
 
-- ✉️ Email: [jprs1308@gmail.com](mailto:jprs1308@gmail.com)
-- 💼 LinkedIn: [João Pedro Rodrigues Silva](https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/)
-- 🌐 GitHub: [Jottynha](https://github.com/Jottynha)
+- **Engenharia da Computação** — CEFET-MG, Campus Divinópolis (9º período).
+- **Iniciação científica concluída** — ferramenta Python para análise de dados de transitórios eletromagnéticos; trabalho apresentado no WRE 2025.
+- **Monitor de Algoritmos e Estruturas de Dados II** — CEFET-MG.
+- **Reconhecimento** — 2º lugar na META 2025, CEFET-MG.
+- **Extensão e eventos** — integrante do CEFET++; organização da Semana das Engenharias.
 
----
+## Atividade no GitHub
 
-## 🇺🇸 English Version
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jottynha&show_icons=true&include_all_commits=true&hide=stars&rank_icon=github&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E&icon_color=64FFDA" alt="Estatísticas públicas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jottynha&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Linguagens mais utilizadas nos repositórios públicos" />
+</div>
 
-# 👋 Welcome, Traveler!  
-> “We're all connected, part of something larger.” – *Outer Wilds*
+## Contato
 
-## 🧠 I'm João Pedro Rodrigues Silva
+Estou aberto a oportunidades e conversas sobre análise de dados, automação, engenharia de software e desenvolvimento de ferramentas computacionais.
 
-I'm a Computer Engineering student at CEFET-MG (Divinópolis Campus), currently in the 7th semester.  
-I'm developing my programming skills while exploring areas such as game development, graphical interfaces, and logic.
+<div align="center">
+  <a href="mailto:jprs1308@gmail.com">E-mail</a> ·
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@jota.resenhas">Jota Resenhas — YouTube</a>
+</div>
 
-🎯 I aim to contribute to creative tech projects involving both hardware and software.
+<details>
+  <summary><strong>English version</strong></summary>
 
----
+## About me
 
-### 🎓 Academic Activities
-- 📚 Computer Engineering – CEFET-MG (7th Semester)
-- 🔬 Undergraduate Research Student
-- 👨‍🏫 Teaching Assistant for Data Structures and Algorithms II
-- 🏆 META 2025 Award – 2nd Place
-- 📄 Research presentation at WRE 2025
-- 💻 Member of CEFET++ Competitive Programming Project
-- 🎯 Engineering Week Organization Team
+  I am a **9th-semester Computer Engineering student at CEFET-MG (Divinópolis Campus)** and a **Data Analyst at Master**, working in the Collections department. My work involves performance indicators, operational data analysis, data organization and reporting to support business decisions.
 
----
+  I am interested in **data engineering, process automation, software development and computational analysis**. I completed an undergraduate research project at CEFET-MG, where I developed a Python tool to process and analyze electromagnetic transient simulation data.
 
-### 🧪 Technologies & Languages
+## Selected projects
 
-*Same as above*
+- [**LIS-ANALYSIS**](https://github.com/Jottynha/LIS-ANALYSIS) — Python application for ATP simulation automation and electromagnetic transient analysis, including a GUI, batch execution, reports, plots, tests and documentation.
+- [**DF-AUTOMATIZADO**](https://github.com/Jottynha/DF-AUTOMATIZADO) — computational drug-design pipeline for molecular preparation, docking, RMSD calculation and result analysis.
+- [**LAC**](https://github.com/Jottynha/LAC) — implementation of Lazy Associative Classification, focused on data structures and computational efficiency.
+- [**MINMAX**](https://github.com/Jottynha/MINMAX) — experimental comparison of minimum/maximum search algorithms and execution times.
 
----
+  Other projects: [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato).
 
-### 📊 GitHub Stats
+## Education and activities
 
-*Same as above*
+- Computer Engineering, CEFET-MG (9th semester).
+- Completed undergraduate research; work presented at WRE 2025.
+- Teaching Assistant for Algorithms and Data Structures II.
+- 2nd place, META 2025, CEFET-MG.
+- Member of CEFET++ extension project; Engineering Week organizing team.
 
----
+## Contact
 
-### 📫 Contact
+  [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/) · [Email](mailto:jprs1308@gmail.com) · [Jota Resenhas — YouTube](https://www.youtube.com/@jota.resenhas)
 
-- ✉️ Email: [jprs1308@gmail.com](mailto:jprs1308@gmail.com)
-- 💼 LinkedIn: [João Pedro Rodrigues Silva](https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/)
-- 🌐 GitHub: [Jottynha](https://github.com/Jottynha)
-
----
-
-![footer](https://capsule-render.vercel.app/api?type=waving&height=140&color=0A192F&section=footer)
+</details>
