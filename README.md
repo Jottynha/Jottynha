@@ -72,14 +72,14 @@ Tenho interesse em **engenharia de dados, automação de processos, desenvolvime
 - **Reconhecimento** — 2º lugar na META 2025, CEFET-MG.
 - **Extensão e eventos** — integrante do CEFET++; organização da Semana das Engenharias.
 
-## Atividade no GitHub
+## Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="./profile/stats.svg" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas nos repositórios públicos" />
+  <a href="https://github.com/Jottynha">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Jottynha&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de João Pedro" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jottynha&layout=compact&langs_count=7&theme=radical" alt="Linguagens mais utilizadas no GitHub" />
+  </a>
 </div>
-
-<sub>Cartões gerados automaticamente pelo GitHub Actions e atualizados diariamente. As linguagens refletem o código dos repositórios públicos próprios, não forks.</sub>
 
 ## Contato
 
