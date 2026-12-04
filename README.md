@@ -1,6 +1,20 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0A192F,100:112240&text=Jo%C3%A3o%20Pedro%20Rodrigues%20Silva&fontColor=F5F7FA&fontSize=34&desc=DATA%20ANALYTICS%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20AUTOMATION&descSize=14&descAlignY=72&descColor=64FFDA" width="100%" alt="João Pedro Rodrigues Silva — Data Analytics, Software Engineering and Automation" />
 
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jprs1308@gmail.com">
+    <img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.youtube.com/@jota.resenhas">
+    <img src="https://img.shields.io/badge/YouTube-Jota%20Resenhas-B91C1C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — Jota Resenhas" />
+  </a>
+  <a href="https://github.com/Jottynha">
+    <img src="https://img.shields.io/badge/GitHub-Jottynha-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
+
 ## Sobre mim
 
 Sou estudante do **9º período de Engenharia da Computação no CEFET-MG (Campus Divinópolis)** e **Analista de Dados na Master**, na área de Cobranças. Trabalho com análise de indicadores, avaliação de desempenho, organização de bases e produção de informações para apoiar decisões operacionais.
@@ -44,11 +58,11 @@ Tenho interesse em **engenharia de dados, automação de processos, desenvolvime
   <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
 </div>
 
-| Área               | Tecnologias                                                                        |
-| ------------------- | ---------------------------------------------------------------------------------- |
-| Dados e automação | Python, SQL, Pandas, NumPy, SciPy, Matplotlib, OpenPyXL, PostgreSQL                |
-| Desenvolvimento     | C, C++, Java, JavaScript, Lua, Pascal, MAXScript, HTML e CSS                       |
-| Ferramentas         | Git, GitHub, Linux, VS Code, LaTeX, ATP/ATPDraw, AutoDock Vina, Dock6 e Open Babel |
+| Área | Tecnologias |
+|---|---|
+| Dados e automação | Python, SQL, Pandas, NumPy, SciPy, Matplotlib, OpenPyXL, PostgreSQL |
+| Desenvolvimento | C, C++, Java, JavaScript, Lua, Pascal, MAXScript, HTML e CSS |
+| Ferramentas | Git, GitHub, Linux, VS Code, LaTeX, ATP/ATPDraw, AutoDock Vina, Dock6 e Open Babel |
 
 ## Formação e atividades
 
@@ -61,9 +75,11 @@ Tenho interesse em **engenharia de dados, automação de processos, desenvolvime
 ## Atividade no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jottynha&show_icons=true&include_all_commits=true&hide=stars&rank_icon=github&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E&icon_color=64FFDA" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jottynha&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Linguagens mais utilizadas nos repositórios públicos" />
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas públicas do GitHub" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas nos repositórios públicos" />
 </div>
+
+<sub>Cartões gerados automaticamente pelo GitHub Actions e atualizados diariamente. As linguagens refletem o código dos repositórios públicos próprios, não forks.</sub>
 
 ## Contato
 
@@ -78,31 +94,30 @@ Estou aberto a oportunidades e conversas sobre análise de dados, automação, e
 <details>
   <summary><strong>English version</strong></summary>
 
-## About me
+  ## About me
 
   I am a **9th-semester Computer Engineering student at CEFET-MG (Divinópolis Campus)** and a **Data Analyst at Master**, working in the Collections department. My work involves performance indicators, operational data analysis, data organization and reporting to support business decisions.
 
   I am interested in **data engineering, process automation, software development and computational analysis**. I completed an undergraduate research project at CEFET-MG, where I developed a Python tool to process and analyze electromagnetic transient simulation data.
 
-## Selected projects
+  ## Selected projects
 
-- [**LIS-ANALYSIS**](https://github.com/Jottynha/LIS-ANALYSIS) — Python application for ATP simulation automation and electromagnetic transient analysis, including a GUI, batch execution, reports, plots, tests and documentation.
-- [**DF-AUTOMATIZADO**](https://github.com/Jottynha/DF-AUTOMATIZADO) — computational drug-design pipeline for molecular preparation, docking, RMSD calculation and result analysis.
-- [**LAC**](https://github.com/Jottynha/LAC) — implementation of Lazy Associative Classification, focused on data structures and computational efficiency.
-- [**MINMAX**](https://github.com/Jottynha/MINMAX) — experimental comparison of minimum/maximum search algorithms and execution times.
+  - [**LIS-ANALYSIS**](https://github.com/Jottynha/LIS-ANALYSIS) — Python application for ATP simulation automation and electromagnetic transient analysis, including a GUI, batch execution, reports, plots, tests and documentation.
+  - [**DF-AUTOMATIZADO**](https://github.com/Jottynha/DF-AUTOMATIZADO) — computational drug-design pipeline for molecular preparation, docking, RMSD calculation and result analysis.
+  - [**LAC**](https://github.com/Jottynha/LAC) — implementation of Lazy Associative Classification, focused on data structures and computational efficiency.
+  - [**MINMAX**](https://github.com/Jottynha/MINMAX) — experimental comparison of minimum/maximum search algorithms and execution times.
 
   Other projects: [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato).
 
-## Education and activities
+  ## Education and activities
 
-- Computer Engineering, CEFET-MG (9th semester).
-- Completed undergraduate research; work presented at WRE 2025.
-- Teaching Assistant for Algorithms and Data Structures II.
-- 2nd place, META 2025, CEFET-MG.
-- Member of CEFET++ extension project; Engineering Week organizing team.
+  - Computer Engineering, CEFET-MG (9th semester).
+  - Completed undergraduate research; work presented at WRE 2025.
+  - Teaching Assistant for Algorithms and Data Structures II.
+  - 2nd place, META 2025, CEFET-MG.
+  - Member of CEFET++ extension project; Engineering Week organizing team.
 
-## Contact
+  ## Contact
 
   [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/) · [Email](mailto:jprs1308@gmail.com) · [Jota Resenhas — YouTube](https://www.youtube.com/@jota.resenhas)
-
 </details>
