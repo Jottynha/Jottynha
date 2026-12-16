@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0A192F,100:112240&text=Jo%C3%A3o%20Pedro%20Rodrigues%20Silva&fontColor=F5F7FA&fontSize=34&desc=DATA%20ANALYTICS%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20AUTOMATION&descSize=14&descAlignY=72&descColor=64FFDA" width="100%" alt="João Pedro Rodrigues Silva — Data Analytics, Software Engineering and Automation" />
 
@@ -48,20 +50,45 @@ Tenho interesse em **engenharia de dados, automação de processos, desenvolvime
       <sub>C++ · Análise de algoritmos · Gnuplot</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/Book-Pulse">BookPulse</a></h3>
+      <p>Sistema de análise de resenhas literárias e sentimentos, explorando técnicas de processamento de linguagem natural e aprendizado de máquina para investigar a relação entre avaliações numéricas e opiniões textuais sobre livros.</p>
+      <sub>Python · JavaScript · HTML · CSS · Pandas · Scikit-learn · NLP · Machine Learning</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jottynha/React-Costs">React-Costs</a></h3>
+      <p>Projeto de desenvolvimento web utilizando React, explorando a construção de interfaces e o desenvolvimento de aplicações com componentes reutilizáveis.</p>
+      <sub>React · JavaScript · HTML · CSS</sub>
+    </td>
+  </tr>
 </table>
 
-**Outros projetos:** [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) — jogo educacional para Sinais e Sistemas Lineares · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) — jogo desenvolvido em Lua para TIC-80 · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) — implementação de autômatos.
+**Outros projetos:** [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) — jogo educacional para Sinais e Sistemas Lineares · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) — jogo desenvolvido em Lua para TIC-80 · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) — implementação de autômatos · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) — simulador de arquitetura multicore.
+
+## Linguagens aplicadas em projetos
+
+| Linguagem | Projetos |
+|---|---|
+| **Python** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [LIS-ANALYSIS](https://github.com/Jottynha/LIS-ANALYSIS) · [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
+| **C++** | [LAC](https://github.com/Jottynha/LAC) · [MINMAX](https://github.com/Jottynha/MINMAX) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) |
+| **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+| **React** | [React-Costs](https://github.com/Jottynha/React-Costs) |
+| **Lua** | [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) |
+| **Pascal** | [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
+| **MAXScript** | [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) |
+| **HTML e CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
 
 ## Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,react,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
 </div>
 
 | Área | Tecnologias |
 |---|---|
 | Dados e automação | Python, SQL, Pandas, NumPy, SciPy, Matplotlib, OpenPyXL, PostgreSQL |
-| Desenvolvimento | C, C++, Java, JavaScript, Lua, Pascal, MAXScript, HTML e CSS |
+| Desenvolvimento | C, C++, Java, JavaScript, React, Lua, Pascal, MAXScript, HTML e CSS |
 | Ferramentas | Git, GitHub, Linux, VS Code, LaTeX, ATP/ATPDraw, AutoDock Vina, Dock6 e Open Babel |
 
 ## Formação e atividades
@@ -106,8 +133,23 @@ Estou aberto a oportunidades e conversas sobre análise de dados, automação, e
   - [**DF-AUTOMATIZADO**](https://github.com/Jottynha/DF-AUTOMATIZADO) — computational drug-design pipeline for molecular preparation, docking, RMSD calculation and result analysis.
   - [**LAC**](https://github.com/Jottynha/LAC) — implementation of Lazy Associative Classification, focused on data structures and computational efficiency.
   - [**MINMAX**](https://github.com/Jottynha/MINMAX) — experimental comparison of minimum/maximum search algorithms and execution times.
+  - [**BookPulse**](https://github.com/Jottynha/Book-Pulse) — book review and sentiment analysis system exploring natural language processing and machine learning.
+  - [**React-Costs**](https://github.com/Jottynha/React-Costs) — web development project using React and reusable components.
 
-  Other projects: [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato).
+  Other projects: [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann).
+
+  ## Programming languages and projects
+
+  | Language | Projects |
+  |---|---|
+  | **Python** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [LIS-ANALYSIS](https://github.com/Jottynha/LIS-ANALYSIS) · [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
+  | **C++** | [LAC](https://github.com/Jottynha/LAC) · [MINMAX](https://github.com/Jottynha/MINMAX) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) |
+  | **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+  | **React** | [React-Costs](https://github.com/Jottynha/React-Costs) |
+  | **Lua** | [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) |
+  | **Pascal** | [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
+  | **MAXScript** | [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) |
+  | **HTML and CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
 
   ## Education and activities
 
@@ -120,4 +162,5 @@ Estou aberto a oportunidades e conversas sobre análise de dados, automação, e
   ## Contact
 
   [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/) · [Email](mailto:jprs1308@gmail.com) · [Jota Resenhas — YouTube](https://www.youtube.com/@jota.resenhas)
+
 </details>
