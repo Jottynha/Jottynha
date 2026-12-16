@@ -1,6 +1,4 @@
-
-
-<div align="center">
+ <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0A192F,100:112240&text=Jo%C3%A3o%20Pedro%20Rodrigues%20Silva&fontColor=F5F7FA&fontSize=34&desc=DATA%20ANALYTICS%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20AUTOMATION&descSize=14&descAlignY=72&descColor=64FFDA" width="100%" alt="João Pedro Rodrigues Silva — Data Analytics, Software Engineering and Automation" />
 
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-silva-19b239363/">
@@ -64,31 +62,40 @@ Tenho interesse em **engenharia de dados, automação de processos, desenvolvime
   </tr>
 </table>
 
+## Projeto recente
+
+### [Silk-Heart — Estante (Acervo pessoal)](https://github.com/Jottynha/Silk-Heart)
+
+Aplicação estática para organização de um acervo pessoal, com funcionalidades para adicionar, editar, excluir, pesquisar e filtrar obras. Inclui integração com serviços externos para busca de capas e publicação pelo GitHub Pages.
+
+<sub>JavaScript · Vite · HTML · CSS · GitHub Actions</sub>
+
 **Outros projetos:** [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) — jogo educacional para Sinais e Sistemas Lineares · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) — jogo desenvolvido em Lua para TIC-80 · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) — implementação de autômatos · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) — simulador de arquitetura multicore.
 
-## Linguagens aplicadas em projetos
+## Linguagens e tecnologias aplicadas em projetos
 
-| Linguagem | Projetos |
+| Linguagem ou tecnologia | Projetos |
 |---|---|
 | **Python** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [LIS-ANALYSIS](https://github.com/Jottynha/LIS-ANALYSIS) · [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
 | **C++** | [LAC](https://github.com/Jottynha/LAC) · [MINMAX](https://github.com/Jottynha/MINMAX) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) |
-| **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+| **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) · [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
 | **React** | [React-Costs](https://github.com/Jottynha/React-Costs) |
+| **Vite** | [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
 | **Lua** | [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) |
 | **Pascal** | [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
 | **MAXScript** | [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) |
-| **HTML e CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+| **HTML e CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) · [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
 
 ## Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,react,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,react,vite,lua,html,css,postgres,git,github,linux,vscode&perline=7" alt="Tecnologias" />
 </div>
 
 | Área | Tecnologias |
 |---|---|
 | Dados e automação | Python, SQL, Pandas, NumPy, SciPy, Matplotlib, OpenPyXL, PostgreSQL |
-| Desenvolvimento | C, C++, Java, JavaScript, React, Lua, Pascal, MAXScript, HTML e CSS |
+| Desenvolvimento | C, C++, Java, JavaScript, React, Vite, Lua, Pascal, MAXScript, HTML e CSS |
 | Ferramentas | Git, GitHub, Linux, VS Code, LaTeX, ATP/ATPDraw, AutoDock Vina, Dock6 e Open Babel |
 
 ## Formação e atividades
@@ -135,21 +142,23 @@ Estou aberto a oportunidades e conversas sobre análise de dados, automação, e
   - [**MINMAX**](https://github.com/Jottynha/MINMAX) — experimental comparison of minimum/maximum search algorithms and execution times.
   - [**BookPulse**](https://github.com/Jottynha/Book-Pulse) — book review and sentiment analysis system exploring natural language processing and machine learning.
   - [**React-Costs**](https://github.com/Jottynha/React-Costs) — web development project using React and reusable components.
+  - [**Silk-Heart — Personal Collection**](https://github.com/Jottynha/Silk-Heart) — a static application to organize a personal collection, with item management, search, filters, cover lookup integrations and GitHub Pages deployment. **Stack:** JavaScript, Vite, HTML, CSS and GitHub Actions.
 
   Other projects: [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann).
 
-  ## Programming languages and projects
+  ## Programming languages and technologies used in projects
 
-  | Language | Projects |
+  | Language or technology | Projects |
   |---|---|
   | **Python** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [LIS-ANALYSIS](https://github.com/Jottynha/LIS-ANALYSIS) · [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) · [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
   | **C++** | [LAC](https://github.com/Jottynha/LAC) · [MINMAX](https://github.com/Jottynha/MINMAX) · [Multicore-SimuladorVonNeumann](https://github.com/Jottynha/Multicore-SimuladorVonNeumann) |
-  | **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+  | **JavaScript** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) · [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
   | **React** | [React-Costs](https://github.com/Jottynha/React-Costs) |
+  | **Vite** | [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
   | **Lua** | [SPACE-INVADERS-LP](https://github.com/Jottynha/SPACE-INVADERS-LP) |
   | **Pascal** | [LFA-Automato](https://github.com/Jottynha/LFA-Automato) |
   | **MAXScript** | [DF-AUTOMATIZADO](https://github.com/Jottynha/DF-AUTOMATIZADO) |
-  | **HTML and CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) |
+  | **HTML and CSS** | [BookPulse](https://github.com/Jottynha/Book-Pulse) · [TRABALHO-SSL](https://github.com/Jottynha/TRABALHO-SSL) · [React-Costs](https://github.com/Jottynha/React-Costs) · [Silk-Heart](https://github.com/Jottynha/Silk-Heart) |
 
   ## Education and activities
 
